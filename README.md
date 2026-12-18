@@ -1,2 +1,2 @@
 # Dibetics-prediction
-repo is for to pridict the diabetics
+this is demo for to pridict the diabetics
